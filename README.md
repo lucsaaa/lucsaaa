@@ -45,11 +45,16 @@ Should I walk or knit today, one Norwegian idiom a day, and a machine for odd id
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
-<a href="https://thee-thy-translator.lovable.app"><img src="img/translator.jpg" width="395" align="left" hspace="14" alt="Ye Olde Translator on parchment"></a>
+<td width="50%" valign="top">
+<a href="https://thee-thy-translator.lovable.app"><img src="img/translator.jpg" alt="Ye Olde Translator on parchment"></a>
 <h3><a href="https://thee-thy-translator.lovable.app">Ye Olde Translator</a></h3>
 Normal English in, very middle age English out. 19 voices, including a Bog Witch.<br>
 <a href="https://github.com/lucsaaa/thee-thy-translator">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://thought-forge-workshop.lovable.app"><img src="img/workshop.jpg" alt="The Thought Workshop greeting the Artisan"></a>
+<h3><a href="https://thought-forge-workshop.lovable.app">The Thought Workshop</a></h3>
+A to-do board where ideas are allowed to stay ideas. Stuck? There is a d20 for that.
 </td>
 </tr>
 </table>
