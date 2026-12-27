@@ -1,16 +1,10 @@
-# Luca Urbán
+# Hi, I'm Luca
 
-Event producer and former creative director, Hungarian in Norway. 15+ years, 400+ events, for 40 to 3,000 people.
+Hungarian, living in Norway. I make events. I used to be a creative director. I'm a geek either way.
 
-- Five years of Microsoft events in Hungary, including Satya Nadella's three-day visit in 2017
-- A gala dinner for 1,000 guests in Oslo, for AIA Singapore, in 2025
-- PUMA House at the 2023 World Athletics Championships, from concept to running it on site
-- Key accounts at the game cinematics studio DIGIC Pictures: Activision, Ubisoft, Tencent and Riot Games
-- Co-founder of FLASH Award, an events industry award with 500+ professionals
+I love video games so much that I went to work in that world for a while. I knit, I crochet, I take photos, I go on very long walks, and I started my own handmade brand.
 
-I also build with AI. I design, direct and test, AI writes the code, mostly [Claude](https://claude.ai). Everything below is live. I wrote the challenges for the SheSTEAMs AI hackathon in Oslo too.
-
-Off duty: video games, knitting, photography, my own handmade brand [Lucza](https://www.instagram.com/lucza.design/), and long walks. The El Camino was one of them.
+And when I want something that doesn't exist, I build it with AI. This page is full of those.
 
 <table>
 <tr>
