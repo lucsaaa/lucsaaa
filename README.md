@@ -1,6 +1,6 @@
 # Luca Urbán
 
-Event producer and former creative director. Hungarian, living in Norway. 400+ events since 2012.
+Event producer and former creative director. Hungarian, living in Norway. 15+ years, 400+ events.
 
 Some of the work:
 
@@ -20,7 +20,7 @@ After work I knit, play chess and Tekken 3, and build the things below. The idea
 <td width="50%" valign="top">
 <a href="https://lucsaaa.github.io"><img src="img/portfolio.jpg" alt="A lit stage in the portfolio game"></a>
 <h3><a href="https://lucsaaa.github.io">The playable portfolio</a></h3>
-My events since 2012, as a platform game. 24 stages, 5 worlds and a boss called "one small change".<br>
+15+ years of events, as a platform game. 24 stages, 5 worlds and a boss called "one small change".<br>
 <a href="https://github.com/lucsaaa/lucsaaa.github.io">Code</a>
 </td>
 <td width="50%" valign="top">
