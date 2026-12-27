@@ -1,8 +1,8 @@
-<img src="img/cast.gif" width="100%" alt="A dark stage with the word standby. A woman in black with a headset gives the go, the lights come on one by one, and the screen says Luca Urbán, event producer. Next to her stand a gamer, a knitter, a photographer, a wanderer and a one-woman orchestra. They all look like Luca.">
+<img src="img/cast.gif" width="100%" alt="A dark stage with the word standby. A woman in a long black coat and a headset gives the go, the lights come on one by one, and the screen says Luca Urbán, event producer. Next to her stand a gamer, a yarn geek, a photographer, a wanderer and a one-woman orchestra. They all look like Luca.">
 
 **Hi, I'm Luca.**
 
-I collect instruments I can't play. I once took the test for air traffic controllers. I walked El Camino. I knit, I take photos, and I liked video games so much that I ended up working in them.
+I collect instruments I can't play. I once took the test for air traffic controllers. I walked El Camino. I knit, crochet and do macramé, I take photos, and I liked video games so much that I ended up working in them.
 
 Hungarian, living in Norway. My CV is a [video game](https://lucsaaa.github.io).
 
