@@ -1,16 +1,19 @@
-# Hi, I'm syllabyll
+# Luca Urbán
 
-Nothing really important here, I just build things with [Claude](https://claude.ai).
+Event producer and former creative director. Hungarian, living in Norway. 400+ events since 2012.
 
-Other people build, like, empires with AI. I build a game out of my CV, a wolf with antlers who teaches me Norwegian and a page that finds my missing stitch. So basically the same level.
+Some of the work:
 
-- Hungarian, living in Norway
-- Event producer since 2012, was a creative director too. 400+ events, no idea how many at this point
-- Geek. Baldur's Gate 3, Tekken 3, chess
-- Knitting, crochet, macramé
-- Not a developer. Claude writes the code, I say no until it's good
+- Managed Satya Nadella's three-day visit to Hungary, from university talks to the big conferences
+- Led the creative and the event for the opening of W Budapest. One hotel, five venues
+- Created PUMA House for the 2023 World Athletics Championships
+- Looked after Ubisoft, Activision, Tencent and Riot Games at DIGIC Pictures
+- Asked Game of Thrones fans for blood. For HBO and the Red Cross, so it was fine
+- Co-founded FLASH Award, the events industry's own prize, 500+ professionals
 
-Everything here is very useful. Mostly to me.
+These days I produce incentive trips and galas across the Nordics, for groups of up to 1,500.
+
+After work I knit, play chess and Tekken 3, and build the things below. The ideas, design and direction are mine, the code is written with [Claude](https://claude.ai).
 
 <table>
 <tr>
@@ -42,14 +45,13 @@ Should I walk or knit today, one Norwegian idiom a day, and a machine for odd id
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://thee-thy-translator.lovable.app"><img src="img/translator.jpg" alt="Ye Olde Translator on parchment"></a>
+<td colspan="2" valign="top">
+<a href="https://thee-thy-translator.lovable.app"><img src="img/translator.jpg" width="395" align="left" hspace="14" alt="Ye Olde Translator on parchment"></a>
 <h3><a href="https://thee-thy-translator.lovable.app">Ye Olde Translator</a></h3>
 Normal English in, very middle age English out. 19 voices, including a Bog Witch.<br>
 <a href="https://github.com/lucsaaa/thee-thy-translator">Code</a>
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
-Handmade things: [LuczaDesign on Etsy](https://www.etsy.com/shop/LuczaDesign). Photos: [@lucsaa](https://www.instagram.com/lucsaa/).
+Work: [LinkedIn](https://www.linkedin.com/in/urbanluca/). Handmade things: [LuczaDesign on Etsy](https://www.etsy.com/shop/LuczaDesign). Photos: [@lucsaa](https://www.instagram.com/lucsaa/).
