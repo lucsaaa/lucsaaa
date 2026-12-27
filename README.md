@@ -1,10 +1,21 @@
-# Hi, I'm Luca
+# Standby lights. Standby sound. Standby Luca.
 
-Hungarian, living in Norway. I make events. I used to be a creative director. I'm a geek either way.
+<img src="img/cast.gif" width="100%" alt="A dark stage with the word standby. A woman in black with a headset gives the go, the lights come on one by one, and the screen says Luca Urbán, event producer. Next to her stand a gamer, a knitter, a photographer, a wanderer and a one-woman orchestra. They all look like Luca.">
 
-I love video games so much that I went to work in that world for a while. I knit, I crochet, I take photos, I go on very long walks, and I started my own handmade brand.
+I produce events. My favourite spot in any venue is behind the FOH desk, in black, with a headset on, about to say go. Runways, stages, big entrances, the model with one shoe, the speaker who was here a second ago. I love all of it.
 
-And when I want something that doesn't exist, I make it. This page is full of those.
+I can dress a table too. I'd rather call the show.
+
+**The cast, all six played by the same Hungarian:**
+
+- **The Show Caller.** Black clothes, headset, no chair. Says "go" and the whole room moves. Once sat the test for air traffic controllers, which explains a lot.
+- **The Gamer.** Loved video games so much that she went to work in them. Still plays. Calls it research.
+- **The Knitter.** Runs a scarf like a production: a plan, a deadline, and a colour change on the last day. Has her own handmade brand, [Lucza](https://www.instagram.com/lucza.design/).
+- **The Photographer.** Will wait forty minutes for the right light. No lighting crew has ever been given that long.
+- **The Wanderer.** Walked El Camino. No run sheet, no radio, and nobody asking for the vegetarian menu.
+- **The Orchestra.** Collects instruments she can't play. The concert keeps getting postponed.
+
+And when I want something that doesn't exist, I make it. My CV, for example, is a video game.
 
 <table>
 <tr>
