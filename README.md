@@ -4,7 +4,7 @@ Hungarian, living in Norway. I make events. I used to be a creative director. I'
 
 I love video games so much that I went to work in that world for a while. I knit, I crochet, I take photos, I go on very long walks, and I started my own handmade brand.
 
-And when I want something that doesn't exist, I build it with AI. This page is full of those.
+And when I want something that doesn't exist, I make it. This page is full of those.
 
 <table>
 <tr>
@@ -50,4 +50,4 @@ A to-do board where ideas are allowed to stay ideas. Stuck? There is a d20 for t
 </tr>
 </table>
 
-Work: [LinkedIn](https://www.linkedin.com/in/urbanluca/). Handmade things: [@lucza.design](https://www.instagram.com/lucza.design/) and [Etsy](https://www.etsy.com/shop/LuczaDesign). Photos: [@lucsaa](https://www.instagram.com/lucsaa/).
+Work: [LinkedIn](https://www.linkedin.com/in/urbanluca/). Handmade things: [@lucza.design](https://www.instagram.com/lucza.design/) and [Etsy](https://www.etsy.com/shop/LuczaDesign). Photos: [@lucsaa](https://www.instagram.com/lucsaa/). My ideas and design, code by [Claude](https://claude.ai).
