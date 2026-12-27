@@ -23,6 +23,18 @@ Seven questions about your event, and a needle that points to where in Norway it
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://www.bookings.themiceguru.com/runfest"><img src="img/runfest-booking.jpg" alt="The RUNFEST 2026 booking page"></a>
+<h3><a href="https://www.bookings.themiceguru.com/runfest">RUNFEST 2026 bookings</a></h3>
+Everything around the race, bookable. Built on Bókun for The MICE Guru.
+</td>
+<td width="50%" valign="top">
+<a href="https://www.bookings.themiceguru.com/fig2027"><img src="img/fig-booking.jpg" alt="The FIG Working Week 2027 booking page"></a>
+<h3><a href="https://www.bookings.themiceguru.com/fig2027">FIG Working Week 2027</a></h3>
+Day trips and longer tours for conference guests in Stavanger. Same engine, very different suit.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://lucsaaa.github.io/lucza-yarn-tools/"><img src="img/yarn.jpg" alt="The yarn tools start page"></a>
 <h3><a href="https://lucsaaa.github.io/lucza-yarn-tools/">Lucza yarn tools</a></h3>
 A row checker for crochet, and two Norwegian-Hungarian knitting patterns with a row tracker.<br>
@@ -78,5 +90,7 @@ A life RPG with real dice, eight realms and quests that happen outside, in actua
 </td>
 </tr>
 </table>
+
+Also made for work: an internal CMS for The MICE Guru, with clients, projects, tasks and calendar in one place. That one stays behind the curtain.
 
 Work: [LinkedIn](https://www.linkedin.com/in/urbanluca/). Handmade things: [@lucza.design](https://www.instagram.com/lucza.design/). Photos: [@lucsaa](https://www.instagram.com/lucsaa/). My ideas and design, code by [Claude](https://claude.ai).
