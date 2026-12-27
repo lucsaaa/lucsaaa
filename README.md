@@ -1,13 +1,13 @@
 # Luca Urbán
 
-Hungarian in Norway. Event producer, former creative director, and a geek with knitting needles and a Fujifilm.
+Hungarian in Norway. Event producer, former creative director, full-time geek.
 
-- 15+ years, 400+ events, and an industry award I co-founded
-- Had my own small handmade business, Lucza. Also invented macramé tiaras
-- Moved from Budapest to the fjords, without a car
-- Walked the Camino, and once took the air traffic controller test
+- I love video games, so I went to work for them. At DIGIC Pictures my clients were Activision, Ubisoft, Tencent and Riot Games. At home it's Baldur's Gate 3, God of War and Tekken 3
+- I love yarn, so in 2020 I started Lucza, my own handmade brand, with macramé tiaras inspired by the Hungarian párta. Now I knit Hungarian tulips and Norwegian stars into the same scarf
+- I love events, so I've made 400+ of them in 15+ years, and co-founded FLASH Award for the people behind them
+- I love photography, so I walk. 142.3 km across Scotland in 2026, and all over Norway with my Fujifilm
 
-These days I knit, photograph Norway and build the things I can't find anywhere else. Some of them are below. The ideas and the design are mine, [Claude](https://claude.ai) writes the code.
+Everything below exists because I wanted it and couldn't find it. I design and direct, [Claude](https://claude.ai) writes the code.
 
 <table>
 <tr>
