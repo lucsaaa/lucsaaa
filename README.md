@@ -15,7 +15,7 @@ A few picked events from 15+ years, as a platform game. 25 stages, 5 worlds and 
 <a href="https://github.com/lucsaaa/lucsaaa.github.io">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://lucsaaa.github.io/norway-compass/"><img src="img/compass.jpg" alt="A sea chart of Norway with a compass needle pointing at Lofoten"></a>
+<a href="https://lucsaaa.github.io/norway-compass/"><img src="img/compass.jpg" alt="A red map of Norway on black, with a compass needle pointing at Lofoten"></a>
 <h3><a href="https://lucsaaa.github.io/norway-compass/">Norway Compass</a></h3>
 Seven questions about your event, and a needle that points to where in Norway it belongs.<br>
 <a href="https://github.com/lucsaaa/norway-compass">Code</a>
