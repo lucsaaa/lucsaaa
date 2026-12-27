@@ -3,9 +3,9 @@
 Hungarian in Norway. Event producer, former creative director, full-time geek.
 
 - I love video games, so I went to work for them. At DIGIC Pictures my clients were Activision, Ubisoft, Tencent and Riot Games. At home it's Baldur's Gate 3, God of War and Tekken 3
-- I love yarn, so in 2020 I started Lucza, my own handmade brand, with macramé tiaras inspired by the Hungarian párta. Now I knit Hungarian tulips and Norwegian stars into the same scarf
+- I love yarn, so in 2020 I started [Lucza](https://www.instagram.com/lucza.design/), my own handmade brand, with macramé tiaras inspired by the Hungarian párta. Now I knit Hungarian tulips and Norwegian stars into the same scarf
 - I love events, so I've made 400+ of them in 15+ years, and co-founded FLASH Award for the people behind them
-- I love photography, so I walk. 142.3 km across Scotland in 2026, and all over Norway with my Fujifilm
+- I love photography, so I walk. The El Camino, 142.3 km across Scotland, and all over Norway with my [Fujifilm](https://www.instagram.com/lucsaa/)
 
 Everything below exists because I wanted it and couldn't find it. I design and direct, [Claude](https://claude.ai) writes the code.
 
@@ -53,4 +53,4 @@ A to-do board where ideas are allowed to stay ideas. Stuck? There is a d20 for t
 </tr>
 </table>
 
-Work: [LinkedIn](https://www.linkedin.com/in/urbanluca/). Handmade things: [LuczaDesign on Etsy](https://www.etsy.com/shop/LuczaDesign). Photos: [@lucsaa](https://www.instagram.com/lucsaa/).
+Work: [LinkedIn](https://www.linkedin.com/in/urbanluca/). Handmade things: [@lucza.design](https://www.instagram.com/lucza.design/) and [Etsy](https://www.etsy.com/shop/LuczaDesign). Photos: [@lucsaa](https://www.instagram.com/lucsaa/).
