@@ -1,13 +1,16 @@
 # Luca Urbán
 
-Hungarian in Norway. Event producer, former creative director, full-time geek.
+Event producer and former creative director, Hungarian in Norway. 15+ years, 400+ events, for 40 to 3,000 people.
 
-- I love video games, so I went to work for them. At DIGIC Pictures my clients were Activision, Ubisoft, Tencent and Riot Games. At home it's Baldur's Gate 3, God of War and Tekken 3
-- I love yarn, so in 2020 I started [Lucza](https://www.instagram.com/lucza.design/), my own handmade brand, with macramé tiaras inspired by the Hungarian párta. Now I knit Hungarian tulips and Norwegian stars into the same scarf
-- I love events, so I've made 400+ of them in 15+ years, and co-founded FLASH Award for the people behind them
-- I love photography, so I walk. The El Camino, 142.3 km across Scotland, and all over Norway with my [Fujifilm](https://www.instagram.com/lucsaa/)
+- Five years of Microsoft events in Hungary, including Satya Nadella's three-day visit in 2017
+- A gala dinner for 1,000 guests in Oslo, for AIA Singapore, in 2025
+- PUMA House at the 2023 World Athletics Championships, from concept to running it on site
+- Key accounts at the game cinematics studio DIGIC Pictures: Activision, Ubisoft, Tencent and Riot Games
+- Co-founder of FLASH Award, an events industry award with 500+ professionals
 
-Everything below exists because I wanted it and couldn't find it. I design and direct, [Claude](https://claude.ai) writes the code.
+I also build with AI. I design, direct and test, AI writes the code, mostly [Claude](https://claude.ai). Everything below is live. I wrote the challenges for the SheSTEAMs AI hackathon in Oslo too.
+
+Off duty: video games, knitting, photography, my own handmade brand [Lucza](https://www.instagram.com/lucza.design/), and long walks. The El Camino was one of them.
 
 <table>
 <tr>
