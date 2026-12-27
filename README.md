@@ -45,7 +45,30 @@ Normal English in, very middle age English out. 19 voices, including a Bog Witch
 <td width="50%" valign="top">
 <a href="https://thought-forge-workshop.lovable.app"><img src="img/workshop.jpg" alt="The Thought Workshop greeting the Artisan"></a>
 <h3><a href="https://thought-forge-workshop.lovable.app">The Thought Workshop</a></h3>
-A to-do board where ideas are allowed to stay ideas. Stuck? There is a d20 for that.
+A to-do board where ideas are allowed to stay ideas. Stuck? There is a d20 for that.<br>
+<a href="https://github.com/lucsaaa/thought-workshop">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://lucsaaa.github.io/little-animations/"><img src="img/animations.jpg" alt="Three animations: Norwegian Christmas in numbers, the light coming back to Tromsø, and a knitted star"></a>
+<h3><a href="https://lucsaaa.github.io/little-animations/">Little animations</a></h3>
+How much sun Tromsø gets, what Norway eats at Christmas, and a card that knits itself.<br>
+<a href="https://github.com/lucsaaa/little-animations">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://lucsaaa.github.io/tarot-journal/"><img src="img/tarot.jpg" alt="Five tarot cards on a dark table"></a>
+<h3><a href="https://lucsaaa.github.io/tarot-journal/">Tarot Journal</a></h3>
+Draw cards, write one line, see what keeps coming back. For thinking, not for predicting.<br>
+<a href="https://github.com/lucsaaa/tarot-journal">Code</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/lucsaaa/chronicle-forge-demo"><img align="left" width="49%" src="img/forge.jpg" alt="The start page of Chronicle Forge"></a>
+<h3>&nbsp;<a href="https://github.com/lucsaaa/chronicle-forge-demo">Chronicle Forge</a></h3>
+&nbsp;A life RPG with real dice, eight realms and quests that happen outside, in actual weather.<br>
+&nbsp;<a href="https://github.com/lucsaaa/chronicle-forge-demo">Code</a>
 </td>
 </tr>
 </table>
