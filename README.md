@@ -1,4 +1,4 @@
-<img src="img/cast.gif" width="100%" alt="A dark stage with the word standby. A woman with shoulder-length hair, a black leather bomber with a shearling collar and a headset gives the go, the lights come on one by one, and the screen says Luca Urbán, event producer. Next to her stand a gamer, a yarn geek, a photographer, a wanderer and a side quester with a chess knight and a ukulele. They all look like Luca.">
+<img src="img/cast.gif" width="100%" alt="A dark stage with the word standby. A woman with shoulder-length hair, dressed all in black with a crew badge and a headset, gives the go, the lights come on one by one, and the screen says Luca Urbán, event producer. Next to her stand a gamer, a yarn geek, a photographer, a wanderer and a side quester in a chessboard vest with a chess knight and a ukulele. They all look like Luca.">
 
 Event producer and former creative director. Hungarian, based in Norway.
 
