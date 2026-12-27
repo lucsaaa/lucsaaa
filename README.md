@@ -1,8 +1,8 @@
-<img src="img/cast.gif" width="100%" alt="A dark stage with the word standby. A woman in a long black coat and a headset gives the go, the lights come on one by one, and the screen says Luca Urbán, event producer. Next to her stand a gamer, a yarn geek, a photographer, a wanderer and a one-woman orchestra. They all look like Luca.">
+<img src="img/cast.gif" width="100%" alt="A dark stage with the word standby. A woman with shoulder-length hair, a long black coat and a headset gives the go, the lights come on one by one, and the screen says Luca Urbán, event producer. Next to her stand a gamer, a yarn geek, a photographer, a wanderer and a side quester with a chess knight and a ukulele. They all look like Luca.">
 
 Event producer and former creative director. Hungarian, based in Norway.
 
-Off stage: video games, knitting, crochet and macramé, my Fujifilm, and long walks, from El Camino to the Scottish Highlands.
+Off stage: video games, my Fujifilm, long walks from El Camino to the Scottish Highlands, and anything you can do with yarn: knitting, crochet, macramé, nålbinding, and whatever I find next.
 
 Curious about everything, so I've learned a lot of instruments and I play chess. Please don't ask for a concert or a match.
 
