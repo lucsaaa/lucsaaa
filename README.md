@@ -11,7 +11,7 @@ Curious about everything, so I've learned a lot of instruments and I play chess.
 <td width="50%" valign="top">
 <a href="https://lucsaaa.github.io"><img src="img/portfolio.jpg" alt="A lit stage in the portfolio game"></a>
 <h3><a href="https://lucsaaa.github.io">The playable portfolio</a></h3>
-15+ years of events, as a platform game. 25 stages, 5 worlds and a boss called "one small change".<br>
+A few picked events from 15+ years, as a platform game. 25 stages, 5 worlds and a boss called "one small change".<br>
 <a href="https://github.com/lucsaaa/lucsaaa.github.io">Code</a>
 </td>
 <td width="50%" valign="top">
