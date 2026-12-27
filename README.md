@@ -1,8 +1,10 @@
 # Hi, I'm syllabyll
 
-By day I produce events in Stavanger, Norway. The rest of the time I knit, crochet, learn Norwegian and make small things for the internet.
+Hungarian in Norway. Former creative director, event producer, knitter and a proper geek.
 
-I'm not a developer. I bring the idea and a lot of opinions, [Claude](https://claude.ai) writes the code, and I send it back until it's right.
+So far I have helped open the first W hotel in Hungary in five venues at once, looked after Ubisoft and Riot Games at a game cinematics studio, and made macramé tiaras because scarves were too obvious. Off duty it's Baldur's Gate 3, Tekken 3, chess, folk dance and a collection of instruments I can't play.
+
+I'm not a developer either, which clearly didn't stop me. I bring the ideas and a lot of opinions, [Claude](https://claude.ai) writes the code, and I send it back until it's right.
 
 <table>
 <tr>
