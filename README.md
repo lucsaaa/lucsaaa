@@ -1,17 +1,23 @@
 # Hi, I'm syllabyll
 
-Hungarian in Norway. Former creative director, event producer, knitter and a proper geek.
+Nothing really important here, I just build things with [Claude](https://claude.ai).
 
-So far I have helped open the first W hotel in Hungary in five venues at once, looked after Ubisoft and Riot Games at a game cinematics studio, and made macramé tiaras because scarves were too obvious. Off duty it's Baldur's Gate 3, Tekken 3, chess, folk dance and a collection of instruments I can't play.
+Other people build, like, empires with AI. I build a game out of my CV, a wolf with antlers who teaches me Norwegian and a page that finds my missing stitch. So basically the same level.
 
-I'm not a developer either, which clearly didn't stop me. I bring the ideas and a lot of opinions, [Claude](https://claude.ai) writes the code, and I send it back until it's right.
+- Hungarian, living in Norway
+- Event producer since 2012, was a creative director too. 400+ events, no idea how many at this point
+- Geek. Baldur's Gate 3, Tekken 3, chess
+- Knitting, crochet, macramé
+- Not a developer. Claude writes the code, I say no until it's good
+
+Everything here is very useful. Mostly to me.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://lucsaaa.github.io"><img src="img/portfolio.jpg" alt="A lit stage in the portfolio game"></a>
 <h3><a href="https://lucsaaa.github.io">The playable portfolio</a></h3>
-15 years of events as a platform game. 24 stages, 5 worlds and a boss called "one small change".<br>
+My events since 2012, as a platform game. 24 stages, 5 worlds and a boss called "one small change".<br>
 <a href="https://github.com/lucsaaa/lucsaaa.github.io">Code</a>
 </td>
 <td width="50%" valign="top">
@@ -34,6 +40,15 @@ A row checker for crochet, and two Norwegian-Hungarian knitting patterns with a 
 Should I walk or knit today, one Norwegian idiom a day, and a machine for odd ideas.<br>
 <a href="https://github.com/lucsaaa/home-screen-widgets">Code</a>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://thee-thy-translator.lovable.app"><img src="img/translator.jpg" alt="Ye Olde Translator on parchment"></a>
+<h3><a href="https://thee-thy-translator.lovable.app">Ye Olde Translator</a></h3>
+Normal English in, very middle age English out. 19 voices, including a Bog Witch.<br>
+<a href="https://github.com/lucsaaa/thee-thy-translator">Code</a>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
