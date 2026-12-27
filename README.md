@@ -1,19 +1,13 @@
 # Luca Urbán
 
-Event producer and former creative director. Hungarian, living in Norway. 15+ years, 400+ events.
+Hungarian in Norway. Event producer, former creative director, and a geek with knitting needles and a Fujifilm.
 
-Some of the work:
+- 15+ years, 400+ events, and an industry award I co-founded
+- Had my own small handmade business, Lucza. Also invented macramé tiaras
+- Moved from Budapest to the fjords, without a car
+- Walked the Camino, and once took the air traffic controller test
 
-- Managed Satya Nadella's three-day visit to Hungary, from university talks to the big conferences
-- Led the creative and the event for the opening of W Budapest. One hotel, five venues
-- Created PUMA House for the 2023 World Athletics Championships
-- Looked after Ubisoft, Activision, Tencent and Riot Games at DIGIC Pictures
-- Asked Game of Thrones fans for blood. For HBO and the Red Cross, so it was fine
-- Co-founded FLASH Award, the events industry's own prize, 500+ professionals
-
-These days I produce incentive trips and galas across the Nordics, for groups of up to 1,500.
-
-After work I knit, play chess and Tekken 3, and build the things below. The ideas, design and direction are mine, the code is written with [Claude](https://claude.ai).
+These days I knit, photograph Norway and build the things I can't find anywhere else. Some of them are below. The ideas and the design are mine, [Claude](https://claude.ai) writes the code.
 
 <table>
 <tr>
