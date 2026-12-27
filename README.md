@@ -2,7 +2,9 @@
 
 Event producer and former creative director. Hungarian, based in Norway.
 
-Off stage: video games, knitting, crochet and macramé, my Fujifilm, long walks (El Camino counts), and a growing collection of instruments I can't play.
+Off stage: video games, knitting, crochet and macramé, my Fujifilm, and long walks, from El Camino to the Scottish Highlands.
+
+Curious about everything, so I've learned a lot of instruments and I play chess. Please don't ask for a concert or a match.
 
 <table>
 <tr>
