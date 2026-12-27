@@ -50,4 +50,4 @@ A to-do board where ideas are allowed to stay ideas. Stuck? There is a d20 for t
 </tr>
 </table>
 
-Work: [LinkedIn](https://www.linkedin.com/in/urbanluca/). Handmade things: [@lucza.design](https://www.instagram.com/lucza.design/) and [Etsy](https://www.etsy.com/shop/LuczaDesign). Photos: [@lucsaa](https://www.instagram.com/lucsaa/). My ideas and design, code by [Claude](https://claude.ai).
+Work: [LinkedIn](https://www.linkedin.com/in/urbanluca/). Handmade things: [@lucza.design](https://www.instagram.com/lucza.design/). Photos: [@lucsaa](https://www.instagram.com/lucsaa/). My ideas and design, code by [Claude](https://claude.ai).
