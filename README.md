@@ -8,6 +8,13 @@ Curious about everything, so I've learned a lot of instruments and I play chess.
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://lucsaaa.github.io/showcase/"><img src="img/new-things.jpg" width="100%" alt="Three bands: One runs the office, with an event CMS. One runs the kitchen, with a weekly menu. One pays me in tea, with a red harbour café in the snow."></a>
+<h3><a href="https://lucsaaa.github.io/showcase/">New things I made</a></h3>
+Guru HQ, the internal CMS for The MICE Guru. Luca's kitchen, with a menu generator that looks into the fridge first. And Loose Threads, a cosy game that runs on my real to-do list. Shown with invented clients, food and chores.
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://lucsaaa.github.io"><img src="img/portfolio.jpg" alt="A lit stage in the portfolio game"></a>
 <h3><a href="https://lucsaaa.github.io">The playable portfolio</a></h3>
@@ -91,6 +98,5 @@ A life RPG with real dice, eight realms and quests that happen outside, in actua
 </tr>
 </table>
 
-Also made for work: an internal CMS for The MICE Guru, with clients, projects, tasks and calendar in one place. That one stays behind the curtain.
 
 Work: [LinkedIn](https://www.linkedin.com/in/urbanluca/). Handmade things: [@lucza.design](https://www.instagram.com/lucza.design/). Photos: [@lucsaa](https://www.instagram.com/lucsaa/). My ideas and design, code by [Claude](https://claude.ai).
